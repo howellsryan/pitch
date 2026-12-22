@@ -33,6 +33,7 @@ jobs:
         with:
           node-version: 22
           cache: npm
+      - run: node .agents/kit/kit.mjs check
       - run: npm ci
 
       # The legacy concatenation path bundles and runs validate.js. It remains

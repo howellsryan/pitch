@@ -115,6 +115,6 @@ and can differ from today's implementation.
 
 ## Agent workflows
 
-[AGENTS.md](AGENTS.md) is the contributor contract. Run `npm run agents:install`
-and `npm run agents:check` to install and verify the pinned workflows described
-in [docs/agent-workflows.md](docs/agent-workflows.md).
+[AGENTS.md](AGENTS.md) is the contributor contract, and
+[.agents/project.md](.agents/project.md) has the commands and the proof expected.
+`node .agents/kit/gate.mjs full` runs everything CI runs.

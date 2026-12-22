@@ -1,0 +1,16 @@
+{
+  "packs": ["core", "design"],
+  "checks": {
+    "fast": [
+      {"name": "lint", "run": "npm run lint"},
+      {"name": "unit tests", "run": "npx vitest run"}
+    ],
+    "full": [
+      {"name": "lint", "run": "npm run lint"},
+      {"name": "tests", "run": "npm test"},
+      {"name": "build", "run": "npm run build"},
+      {"name": "club accents", "run": "npm run check:accents"},
+      {"name": "deep match balance", "run": "npm run balance:match:deep:check"}
+    ]
+  }
+}
