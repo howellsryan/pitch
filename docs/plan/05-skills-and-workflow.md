@@ -1,8 +1,8 @@
 # 05 — Skills to vendor, and how the workflow changes
 
 > Historical migration record. The copy/install instructions below are superseded
-> by [the shared workflow contract](../agent-workflows.md). Shared skills are now
-> versioned dependencies of Agent-Template, not maintained copies in this repo.
+> by the agent kit: shared skills are installed from Agent-Template into
+> `.agents/skills/` and checked against `.agents/kit.lock.json`.
 
 
 ## What to take from 3site
